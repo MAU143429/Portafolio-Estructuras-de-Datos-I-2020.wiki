@@ -25,15 +25,20 @@ Podemos diseñar y construir programas orientando objetos para dar solución a u
 
 
 4. **Atributos**:Es un elementos de datos de una clase.Pueden ser tratados como int. Pensar en atributos como si fueran variable.
+=========Clase 19 de febrero de 2020 ==================================================================
+antes de iniciar la clase el profe resolvió algunas dudas de la primera tarea
+5. **Métodos**: Son operaciones que permiten hacer cambios en un objeto.Los métodos definen la interfaz de un objeto por ejemplo los pedales de un carro es una parte de esa interfaz. Gracias a los pedales no tenemos que interactuar directamente con el motor para lograr que el carro vaya mas rápido o lento. el carro esconde una complejidad mecánica a la que no accedemos debido a que nuestra interfaz seria el pedal.
+6. **Instancia**: Instanciación es el proceso de crear un objeto a partir de una clase que ya esta creada previamente.Cada instancia es una entidad separada.Un cambio de instancia no afecta otras instancias DIRECTAMENTE de la misma clase.
+7. **Herencia**:En la vida real existen objetos que son jerárquicos y en el caso de la herencia se necesita distinción entre dos objetos, pueden tener el mismo método pero al menos algo deben de tener distinto de lo contrario no podría ser llamado herencia. A la clase padre se le puede llamar también súper clase, una clase se puede relacionar con otro en una relación padre e hijo.La clase hija también se conoce como subclase, la herencia permite que la clase hija hereda métodos y atributos de su padre pero no solo eso ella modifica algunos o agrega otros que el padre no posee
+
+8. **Polimorfismo**: Esta relacionado con el concepto de herencia y nos permite tratar diferentes objetos como si fueran los mismos. Una subclase puede modificar los métodos heredados de su clase padre esto es llamado sobre escritura. Metodos abstractos es un método que tiene la clase padre y lo implementa la clase hija. No puedo tener polimorfismo si no tengo herencia y sobre escritura
 
 
-5. **Métodos**:
-6. **Instancia**:
-7. **Herencia**:
-8. **Polimorfismo**:
+**sobrescritura** es la capacidad que tiene un objeto de heredar métodos y modificarlos
 
+**sobrecarga** es la capacidad de tener muchos métodos que se llamen igual pero tengan parámetros distintos
 
-
+**Modularidad**: Es el agrupamiento de clases y relaciona las abstracciones logicas. su objetivo es reutlizar un modulo que pueda ser utilizado en otro codigo. Nos evita el copypaste. Dividelo y vencera. 
 
 
 
