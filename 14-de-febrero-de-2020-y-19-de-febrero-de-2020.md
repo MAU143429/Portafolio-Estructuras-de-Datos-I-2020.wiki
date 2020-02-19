@@ -34,9 +34,9 @@ antes de iniciar la clase el profe resolvió algunas dudas de la primera tarea
 8. **Polimorfismo**: Esta relacionado con el concepto de herencia y nos permite tratar diferentes objetos como si fueran los mismos. Una subclase puede modificar los métodos heredados de su clase padre esto es llamado sobre escritura. Metodos abstractos es un método que tiene la clase padre y lo implementa la clase hija. No puedo tener polimorfismo si no tengo herencia y sobre escritura
 
 
-**sobrescritura** es la capacidad que tiene un objeto de heredar métodos y modificarlos
+**Sobrescritura** es la capacidad que tiene un objeto de heredar métodos y modificarlos
 
-**sobrecarga** es la capacidad de tener muchos métodos que se llamen igual pero tengan parámetros distintos
+**Sobrecarga** es la capacidad de tener muchos métodos que se llamen igual pero tengan parámetros distintos
 
 **Modularidad**: Es el agrupamiento de clases y relaciona las abstracciones logicas. su objetivo es reutlizar un modulo que pueda ser utilizado en otro codigo. Nos evita el copypaste. Dividelo y vencera. 
 
