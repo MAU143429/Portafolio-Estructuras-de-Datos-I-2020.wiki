@@ -65,4 +65,4 @@ Es un observador no sabe siempre que cambio
 
 Tarea
 
-que es un patron de arquitectura!
+que es un patron de arquitectura!mvc
