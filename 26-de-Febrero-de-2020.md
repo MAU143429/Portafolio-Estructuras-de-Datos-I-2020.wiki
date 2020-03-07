@@ -43,20 +43,21 @@ un modelo es una simplificación de la realidad. abstracción
 El modelado es bien aceptado por la tecnica de ingenieria 
 
 
-Un UML esta compuesto por 3 tipos de modelos:
-Modelo funcional 
-modelo de objetos
-modelo dinámico
+Un UML está compuesto por 3 tipos de modelos:
+**1. Modelo funcional** 
+**2. Modelo de objetos**
+**3. Modelo dinámico**
 
-uno de los mas comunes es el diagrama de clases 
+uno de los más comunes es el diagrama de clases 
 
 
 ## DIAGRAMA DE CLASES
- conocido como diagrama de vista estática.El diagrama captura al objeto y lo incluye en su estructura y operaciones que se hacen sobre los datos.
+Conocido como diagrama de vista estática.El diagrama captura al objeto y lo incluye en su estructura y operaciones que se hacen sobre los datos.
 La clase se representa como Nombre de la Clase
                             Atributos
                             Operaciones
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fstfys.wordpress.com%2F2011%2F04%2F28%2Fmodelado-orientados-a-objetos%2F&psig=AOvVaw1-J95bFJQSK9MnJZJtDdOC&ust=1583710769803000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCIjosMXEiegCFQAAAAAdAAAAABAD)
+
+![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fstfys.wordpress.com%2F2011%2F04%2F28%2Fmodelado-orientados-a-objetos%2F&psig=AOvVaw1J95bFJQSK9MnJZJtDdOC&ust=1583710769803000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCIjosMXEiegCFQAAAAAdAAAAABAD)
 
 
 
