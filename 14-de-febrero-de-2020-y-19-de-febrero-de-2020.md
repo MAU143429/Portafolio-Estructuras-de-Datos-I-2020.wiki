@@ -1,7 +1,7 @@
 # POO
 
-la clase comenzó con una dinámica nos propuso pensar en un carro y mencionar características del mismo observando la imagen de la presentación luego nos puso a decir acciones que podríamos hacer con el carro y relacionamos eso con atributos de un objeto. debemos hablar de cantidad para que sea un atributo no objeto a objeto sino objeto a atributo. casa puerta NO...
-casa 3 puertas SI.. Aprendemos de los objetos viendo que hacen.La interacciona es muy importa puede que existan objetos pero la interacción es importante. hay que definir los objetos ESPECÍFICAMENTE que es lo que se necesita de ese objeto. OBSERVACIÓN E INTERACCIÓN CON OBJETOS. Cada uno busco que era un paradigma y se puede llamar paradigma a una forma o patrón de hacer algo.Un paradigma ya orientando el concepto un poco mas a las ciencias de la computación seria como la forma fundamental de construir estructuras y elementos de programas computacionales. Es la forma en la que un lenguaje ve al mundo.
+La clase comenzó con una dinámica nos propuso pensar en un carro y mencionar características del mismo observando la imagen de la presentación luego nos puso a decir acciones que podríamos hacer con el carro y relacionamos eso con atributos de un objeto. debemos hablar de cantidad para que sea un atributo no objeto a objeto sino objeto a atributo. casa puerta NO...
+casa 3 puertas SI.. Aprendemos de los objetos viendo que hacen.La interacciona es muy importa puede que existan objetos pero la interacción es importante. hay que definir los objetos ESPECÍFICAMENTE que es lo que se necesita de ese objeto. OBSERVACIÓN E INTERACCIÓN CON OBJETOS. Cada uno busco que era un paradigma y se puede llamar paradigma a una forma o patrón de hacer algo.Un paradigma ya orientando el concepto un poco mas a las ciencias de la computación sería como la forma fundamental de construir estructuras y elementos de programas computacionales. Es la forma en la que un lenguaje ve al mundo.
 
 ## 4 paradigmas principales.
 
@@ -27,7 +27,7 @@ Podemos diseñar y construir programas orientando objetos para dar solución a u
 
 
 4. **Atributos**:Es un elementos de datos de una clase.Pueden ser tratados como int. Pensar en atributos como si fueran variable.
-=========Clase 19 de febrero de 2020 ==================================================================
+=========Clase 19 de febrero de 2020 ====================================================================================
 antes de iniciar la clase el profe resolvió algunas dudas de la primera tarea
 5. **Métodos**: Son operaciones que permiten hacer cambios en un objeto.Los métodos definen la interfaz de un objeto por ejemplo los pedales de un carro es una parte de esa interfaz. Gracias a los pedales no tenemos que interactuar directamente con el motor para lograr que el carro vaya mas rápido o lento. el carro esconde una complejidad mecánica a la que no accedemos debido a que nuestra interfaz seria el pedal.
 6. **Instancia**: Instanciación es el proceso de crear un objeto a partir de una clase que ya esta creada previamente.Cada instancia es una entidad separada.Un cambio de instancia no afecta otras instancias DIRECTAMENTE de la misma clase.
@@ -38,7 +38,7 @@ antes de iniciar la clase el profe resolvió algunas dudas de la primera tarea
 
 **Sobrescritura** es la capacidad que tiene un objeto de heredar métodos y modificarlos
 
-**Sobrecarga** es la capacidad de tener muchos métodos que se llamen igual pero tengan parámetros distintos
+**Sobrecarga** es la capacidad de tener muchos métodos que se llamen igual pero quetengan parámetros distintos
 
 **Modularidad**: Es el agrupamiento de clases y relaciona las abstracciones lógicas. su objetivo es RE utilizar un módulo que pueda ser utilizado en otro código. Nos evita el copypaste. Divide y vencerás. 
 
