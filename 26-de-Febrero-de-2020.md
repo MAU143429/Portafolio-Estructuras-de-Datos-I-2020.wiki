@@ -57,7 +57,7 @@ La clase se representa como Nombre de la Clase
                             Atributos
                             Operaciones
 
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fstfys.wordpress.com%2F2011%2F04%2F28%2Fmodelado-orientados-a-objetos%2F&psig=AOvVaw1J95bFJQSK9MnJZJtDdOC&ust=1583710769803000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCIjosMXEiegCFQAAAAAdAAAAABAD)
+![](https://stfys.files.wordpress.com/2011/04/uno.png)
 
 
 
