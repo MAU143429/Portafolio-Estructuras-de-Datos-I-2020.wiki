@@ -1,22 +1,27 @@
 (El profe entrego los resultados del primer quiz y se le solicito a un estudiante que dijera la respuesta a la tarea moral del 28 de febrero)
 
 
-
+## Agregación y Composición 
 
 La agregación es la relación débil y la composición una relación fuerte, ejm cuerpo de un humano y sus órganos, escuela y estudiante,ejemplo cuartos y casa es composición empleado y compañía agregación
 
-en caso de existir una herencia el triangulo apunta a la clase padre
+en caso de existir una herencia el triángulo apunta a la clase padre
+
+# Que es la Realización??
 
 La realización es una relación entre implementación y realización, son clases que dependen de otra pero pero la otra no pueda realizar nada sin tener alguna de ellas
 
-Donde Crear los diagramas de Clases???
+# Donde Crear los diagramas de Clases???
 
 Hay muchas herramienta open source que me permite crear los UML
-Algunos de ellos generan código mediante un diagrama (forward engineering)
-o que a partir de un diagram genere un código
+
+1. Forward Engineering: se crea el código desde el  diagrama que fue creado
+
+2. Reverse Engineering: Generar diagramas desde un código que ya existente.
 
 
-Algunos programas son
+Algunos programas son:
+
 * Microsoft Visio
 * Lucid Chart
 * Ibm Rational
@@ -32,7 +37,7 @@ como logro yo elaborar un buen diseño!
 
 El diseño orientado a objetos deberían ayudarnos a crear buenos diseños. El termino green light se relaciona si ya esta el presupuesto para iniciar el proyecto.....
 
- Que es Scrum gestión de proyectos investigar
+Tareita:Que es Scrum gestión de proyectos investigar
 
 
 ****## Fase 1**: Modelado Conceptual**: Entender el dominio del problema al cual deseo dar solución.
@@ -72,16 +77,18 @@ Richard Helm
 Ralph johnson
 john Vlissides
 
-Ellos recopilaron las mejores practicas en cuanto a diseño de software y básicamente lo que hicieron fueron formalizar las buenas practicas
+Ellos recopilaron las mejores prácticas en cuanto a diseño de software y básicamente lo que hicieron fueron formalizar las buenas prácticas
 
 Los patrones se clasifican en dos criterios 
 
 Propósito: Refleja que es lo que hace el patrón
 
-Alcance: Especifica la aplicación para clases y objetos   ***buscar tabla de la categoría
+Alcance: Especifica la aplicación para clases y objetos   
+
+![](https://scielo.conicyt.cl/fbpe/img/infotec/v24n3/art12-t10.jpg)
 
 
-# El creacional:| es el que concierne la creación de objetos
+# El creacional:es el que concierne la creación de objetos
 
 # El estructural:realizar composición entre clases y objetos
 
