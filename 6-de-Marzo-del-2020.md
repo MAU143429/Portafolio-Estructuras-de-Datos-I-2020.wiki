@@ -34,15 +34,12 @@ Cuando queremos dar una librería de productos pero solo queremos revelar su apa
 ![](https://miro.medium.com/max/710/1*qWRYA76F_iuxL_BOsYdVtA.png)
 
 
-
-
-
-**### Patrones Estructurales:**
+# Patrones Estructurales:
 
 Describir las formas en cómo la composición de objetos me permite agregar más funcionalidades 
 
 
-## **Facade**
+## Facade
 Proveer una interfaz unificada para un conjunto de sistemas, el va busca lo que necesito y me lo da, aunque existan comunicaciones entre subsistemas
 
 Permite que los subsistemas sean más fáciles de utilizar
@@ -51,15 +48,15 @@ Cuando existe mucha dependencia entre el cliente y las clases que están dentro 
 
 ![](https://danielggarcia.files.wordpress.com/2014/02/022014_2335_patronesest1.png?w=620&zoom=2)
 
-**## Adapter**
+## Adapter
 Convertir una interfaz de una clase en otra que si necesita otra clase, permite que dos clases trabajen juntas aunque normalmente no podrían
 
 Aplica cuando queremos usar una clase que ya existe pero la interfaz no es compatible con la clase que ya existe.
 
-**## Patrones de Comportamiento:**
+## Patrones de Comportamiento:**
 Asigna responsabilidades a ambos objetos, describe los patrones de comunicación entre clases
 
-**Observer**: Es una dependencia 1 aa muchos, que si ese 1 cambia algo se notifica a todos que cambio.
+##Observer: Es una dependencia 1 aa muchos, que si ese 1 cambia algo se notifica a todos que cambio.
 
 Función el 1 informa cambio
 o los muchos preguntan por un cambio
@@ -77,6 +74,6 @@ Es un observador no sabe siempre que cambio
 
 
 
-Tarea
+**Tarea**
 
 Que es un patrón de arquitectura!mvc
