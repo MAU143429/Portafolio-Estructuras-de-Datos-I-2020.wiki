@@ -1,6 +1,6 @@
 (Hoy hicimos el primer quiz que incorporaba los conceptos de POO y su aplicación)
 
-### ## **Tema 2: Diagrama de clases y diseno de patrones**
+### ## **Tema 2: Diagrama de clases y diseño de patrones**
 
 **Cuando uno recibe un proyecto que se hace??**
 Existen muchas formas mediante la cual se pueden realizar trabajos 
