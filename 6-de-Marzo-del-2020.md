@@ -60,7 +60,8 @@ Aplica cuando queremos usar una clase que ya existe pero la interfaz no es compa
 ## Patrones de Comportamiento:
 Asigna responsabilidades a ambos objetos, describe los patrones de comunicación entre clases
 
-## Observer: Es una dependencia uno a muchos, que si ese uno cambia algo se notifica a todos que cambio es decir los listeners están en un objeto de interés.
+## Observer:
+ Es una dependencia uno a muchos, que si ese uno cambia algo se notifica a todos que cambio es decir los listeners están en un objeto de interés.
 
 Función el uno informa del cambio de manera masiva o bien los muchos observers preguntan por un cambio
 
