@@ -14,6 +14,7 @@ Este tipo de cosas separan a un ingeniero de un niño prodigio
 
 Que es un Diagrama de Clase??
 
+![](https://image.slidesharecdn.com/uml-091209095828-phpapp02/95/uml-38-728.jpg?cb=1260352753)
 
 Primero necesitamos tener la noción de que es un UML(Unified Modeling Lenguaje) es un lenguaje estándar para crear planos mas profesionales.
  que es SDLC= Software Development Life Cycle
