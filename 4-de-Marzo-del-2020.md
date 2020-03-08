@@ -54,14 +54,14 @@ Una historia de usuario es una forma simple de recolectar requerimientos.
 **Fase 3:** Diseño: Es el paso final del OOD. Con la información recolectada se puede comenzar a crear el Diagrama de Clases
 
 
-         **Paso 1:** Identificar las clases. Poner atención en las historias de usuario y los sustantivos, no estrés  si 
-           no están todas las clases la solución final probablemente se va a ver muy diferente a su diseño
+**Paso 1:** Identificar las clases. Poner atención en las historias de usuario y los sustantivos, no estrés  si 
+no están todas las clases la solución final probablemente se va a ver muy diferente a su diseño
 
-         **Paso 2:** Identificar Asociaciones entre las clases, al encontrar las relaciones es probable que se quitan 
-         algunas clases o se agreguen otras. No puedo hacer un UML en donde una clase mínimo no se desarrolle con otra
+**Paso 2:** Identificar Asociaciones entre las clases, al encontrar las relaciones es probable que se quitan 
+algunas clases o se agreguen otras. No puedo hacer un UML en donde una clase mínimo no se desarrolle con otra
     
-         **Paso 3:** Identificar Atributos y métodos, verbos(métodos) y adjetivos(atributos). Cuando tengo ya todo 
-         comienzo el UML 
+**Paso 3:** Identificar Atributos y métodos, verbos(métodos) y adjetivos(atributos). Cuando tengo ya todo 
+comienzo el UML 
 
 
 
