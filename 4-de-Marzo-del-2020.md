@@ -40,23 +40,23 @@ El diseño orientado a objetos deberían ayudarnos a crear buenos diseños. El t
 Tareita:Que es Scrum gestión de proyectos investigar
 
 
-## Fase 1: Modelado Conceptual : Entender el dominio del problema al cual deseo dar solución.
+**Fase 1:** Modelado Conceptual : Entender el dominio del problema al cual deseo dar solución.
 Cree un modelo conceptual no UML que me puede explicar a grandes rasgos el objetivo del proyecto y que ayude a entender el problema al que una se va a enfrentar  Buscamos tener una imagen general del problema que estamos atacando, no pienso en solución simplemente veo y entiendo el problema
 
 
-## Fase 2: Análisis : Realizo una investigación a profundidad de que es lo que tengo que hacer, hablo con la persona y obtengo datos de que es lo que tengo que hacer que quiere que contenga lo que yo vaya a hacer es un tipo de requerimiento, para esto se puede utilizar las historias de usuario.Procesos de desarrollo ágil 
+**Fase 2:** Análisis : Realizó una investigación a profundidad de que es lo que tengo que hacer, hablo con la persona y obtengo datos de que es lo que tengo que hacer que quiere que contenga lo que yo vaya a hacer es un tipo de requerimiento, para esto se puede utilizar las historias de usuario.Procesos de desarrollo ágil 
 
 Una historia de usuario es una forma simple de recolectar requerimientos.
            1.Yo como
            2.Que es lo que quiere y para que lo quiere
            3.Crear prototipos, que es una versión básica de una solución de lo que deseo construir
 
-## Fase 3: Diseño: Es el paso final del OOD. Con la información recolectada se puede comenzar a crear el Diagrama de Clases
+**Fase 3:** Diseño: Es el paso final del OOD. Con la información recolectada se puede comenzar a crear el Diagrama de Clases
 
 
-Paso 1: Identificar las clases. Poner atención en las historias de usuario y los sustantivos, no estrés  si no están todas las clases la solución final probablemente se va a ver muy diferente a su diseño
+**Paso 1:** Identificar las clases. Poner atención en las historias de usuario y los sustantivos, no estrés  si no están todas las clases la solución final probablemente se va a ver muy diferente a su diseño
 
-Paso 2: Identificar Asociaciones entre las clases, al encontrar las relaciones es probable que se quitan algunas clases o se agreguen otras. No puedo hacer un UML en donde una clase mínimo no se desarrolle con otra
+**Paso 2:** Identificar Asociaciones entre las clases, al encontrar las relaciones es probable que se quitan algunas clases o se agreguen otras. No puedo hacer un UML en donde una clase mínimo no se desarrolle con otra
 Paso 3: Identificar Atributos y métodos, verbos(métodos) y adjetivos(atributos). Cuando tengo ya todo comienzo el UML 
 
 
@@ -88,11 +88,11 @@ Alcance: Especifica la aplicación para clases y objetos
 ![](https://scielo.conicyt.cl/fbpe/img/infotec/v24n3/art12-t10.jpg)
 
 
-# El creacional:es el que concierne la creación de objetos
+**El creacional:**Es el que concierne la creación de objetos
 
-# El estructural:realizar composición entre clases y objetos
+**El estructural:**Realizar composición entre clases y objetos
 
-# El Comportamiento: definir la forma en la que la clases y los objetos  se pueden distribuir responsabilidades entre clases y objetos
+**El Comportamiento:** Definir la forma en la que la clases y los objetos  se pueden distribuir responsabilidades entre clases y objetos
 
 
 Pueden ser orientados a clases u objetos.
