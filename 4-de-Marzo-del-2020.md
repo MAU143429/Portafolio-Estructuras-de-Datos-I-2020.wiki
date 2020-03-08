@@ -7,11 +7,11 @@ La agregación es la relación débil y la composición una relación fuerte, ej
 
 en caso de existir una herencia el triángulo apunta a la clase padre
 
-# Que es la Realización??
+## Que es la Realización??
 
 La realización es una relación entre implementación y realización, son clases que dependen de otra pero pero la otra no pueda realizar nada sin tener alguna de ellas
 
-# Donde Crear los diagramas de Clases???
+## Donde Crear los diagramas de Clases???
 
 Hay muchas herramienta open source que me permite crear los UML
 
@@ -40,11 +40,11 @@ El diseño orientado a objetos deberían ayudarnos a crear buenos diseños. El t
 Tareita:Que es Scrum gestión de proyectos investigar
 
 
-****## Fase 1**: Modelado Conceptual**: Entender el dominio del problema al cual deseo dar solución.
+## Fase 1: Modelado Conceptual : Entender el dominio del problema al cual deseo dar solución.
 Cree un modelo conceptual no UML que me puede explicar a grandes rasgos el objetivo del proyecto y que ayude a entender el problema al que una se va a enfrentar  Buscamos tener una imagen general del problema que estamos atacando, no pienso en solución simplemente veo y entiendo el problema
 
 
-**## Fase 2: Análisis**: Realizo una investigación a profundidad de que es lo que tengo que hacer, hablo con la persona y obtengo datos de que es lo que tengo que hacer que quiere que contenga lo que yo vaya a hacer es un tipo de requerimiento, para esto se puede utilizar las historias de usuario.Procesos de desarrollo ágil 
+## Fase 2: Análisis : Realizo una investigación a profundidad de que es lo que tengo que hacer, hablo con la persona y obtengo datos de que es lo que tengo que hacer que quiere que contenga lo que yo vaya a hacer es un tipo de requerimiento, para esto se puede utilizar las historias de usuario.Procesos de desarrollo ágil 
 
 Una historia de usuario es una forma simple de recolectar requerimientos.
            1.Yo como
