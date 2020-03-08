@@ -6,7 +6,7 @@ Patrones Creacionales: Es un solo sistema que el sistema en general sea dependie
 Se enfoca en dos principales cosas.
 
 1. encapsula el conocimiento el de una clase en concreta
-2.
+
 
 
 ## Singleton
