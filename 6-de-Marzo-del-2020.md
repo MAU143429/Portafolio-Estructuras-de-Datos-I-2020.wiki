@@ -36,13 +36,14 @@ Cuando queremos dar una librería de productos pero solo queremos revelar su apa
 
 # Patrones Estructurales:
 
-Describir las formas en cómo la composición de objetos me permite agregar más funcionalidades 
+Describir las formas en cómo la composición de objetos me permite agregar más funcionalidades y crear estructuras mas grandes.
 
 
 ## Facade
 Proveer una interfaz unificada para un conjunto de sistemas, el va busca lo que necesito y me lo da, aunque existan comunicaciones entre subsistemas
 
-Permite que los subsistemas sean más fáciles de utilizar
+Los clientes se comunican con los subsistemas a través del facade
+Permite que los subsistemas sean más fáciles de utilizar al crear una interfaz de alto nivel
 Se aplica cuando hay muchos subsistemas y busca simplificar un proceso
 Cuando existe mucha dependencia entre el cliente y las clases que están dentro de los subsistemas, básicamente desacopla o disminuye la dependencia
 
@@ -53,18 +54,23 @@ Convertir una interfaz de una clase en otra que si necesita otra clase, permite 
 
 Aplica cuando queremos usar una clase que ya existe pero la interfaz no es compatible con la clase que ya existe.
 
-## Patrones de Comportamiento:**
+![](https://media.geeksforgeeks.org/wp-content/uploads/classDiagram.jpg)
+
+
+## Patrones de Comportamiento:
 Asigna responsabilidades a ambos objetos, describe los patrones de comunicación entre clases
 
-##Observer: Es una dependencia 1 aa muchos, que si ese 1 cambia algo se notifica a todos que cambio.
+## Observer: Es una dependencia uno a muchos, que si ese uno cambia algo se notifica a todos que cambio es decir los listeners están en un objeto de interés.
 
-Función el 1 informa cambio
-o los muchos preguntan por un cambio
+Función el uno informa del cambio de manera masiva o bien los muchos observers preguntan por un cambio
 
 Concrete subject notifica a los observadores
 
+**Cuando la debemos aplicar?**
+
 La aplicamos cuando el cambio de un objeto cambio el estado de muchos otros
 El objeto puede ser notificado por otros objetos haciendo interrupciones.
+Es difícil hacer que el observer se de cuenta que es lo que cambio
 
 Consecuencias:
 Actualizaciones inesperadas
@@ -72,8 +78,9 @@ Comunicación masiva
 Desacople sujeto observador
 Es un observador no sabe siempre que cambio 
 
+![](https://media.geeksforgeeks.org/wp-content/uploads/ObserverPatternSet-2.png)
 
 
 **Tarea**
 
-Que es un patrón de arquitectura!mvc
+Que es un patrón de arquitectura específicamente mvc
