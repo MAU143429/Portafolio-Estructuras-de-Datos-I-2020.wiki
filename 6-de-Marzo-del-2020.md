@@ -18,7 +18,7 @@ Objetivo:Define una clase que le permite al cliente acceder a una sola instancia
 ![](https://www.researchgate.net/profile/Armando_Rene_Narvaez_Contreras/publication/314175216/figure/fig8/AS:467513608806409@1488475338499/Singleton-pattern-class-diagram.png)
 
 
-## **Abstract Factory:** 
+## **Abstract Factory** 
 **Objetivo:** Proveer una interfaz para crear familias de objetos relacionados o independientes sin especificar una clase concreta. Un cliente se encarga de crear familias de productos y solo se tiene una instancia creada en el tiempo de ejecución.
 Ejm: Interfaz gráfica en la que puedo crear botones y demás. Se puede visualizar con esa misma librería tanto en Windows como en Linux pero puede tener un diferente botón para windows y otro par linux
 
@@ -60,7 +60,7 @@ Aplica cuando queremos usar una clase que ya existe pero la interfaz no es compa
 ## Patrones de Comportamiento:
 Asigna responsabilidades a ambos objetos, describe los patrones de comunicación entre clases
 
-## Observer:
+## Observer
  Es una dependencia uno a muchos, que si ese uno cambia algo se notifica a todos que cambio es decir los listeners están en un objeto de interés.
 
 Función el uno informa del cambio de manera masiva o bien los muchos observers preguntan por un cambio
