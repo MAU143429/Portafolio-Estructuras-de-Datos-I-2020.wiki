@@ -1,9 +1,9 @@
-El profe entrego los resultados del primer quiz y se le solicito a un estudiante que dijera la respuesta a la tarea moral del 28 de febrero
+(El profe entrego los resultados del primer quiz y se le solicito a un estudiante que dijera la respuesta a la tarea moral del 28 de febrero)
 
 
 
 
-La agregación es la relación débil y la composición una relación fuerte, ejm cuerpo de un humano y sus órganos, escuela y estudiante,ejmp cuartos y casa es composición empleado y compañía agregación
+La agregación es la relación débil y la composición una relación fuerte, ejm cuerpo de un humano y sus órganos, escuela y estudiante,ejemplo cuartos y casa es composición empleado y compañía agregación
 
 en caso de existir una herencia el triangulo apunta a la clase padre
 
@@ -12,19 +12,19 @@ La realización es una relación entre implementación y realización, son clase
 Donde Crear los diagramas de Clases???
 
 Hay muchas herramienta open source que me permite crear los UML
-Algunos de ellos generan codigo mediante un diagrama (forward ingenierring)
-o que apartir de un diagram genere un codigo
+Algunos de ellos generan código mediante un diagrama (forward engineering)
+o que a partir de un diagram genere un código
 
 
 Algunos programas son
-Microsoft Visio
-Lucid Chart
-Ibm Rational
-Eclipse Plugins
-DIA
+* Microsoft Visio
+* Lucid Chart
+* Ibm Rational
+* Eclipse Plugins
+* DIA
 
 
-Diseño Orientado a objetos:
+## Diseño Orientado a objetos:
 
 Los problemas se solucionan de diferentes maneras
 Que es un buen diseño??
@@ -32,7 +32,7 @@ como logro yo elaborar un buen diseño!
 
 El diseño orientado a objetos deberían ayudarnos a crear buenos diseños. El termino green light se relaciona si ya esta el presupuesto para iniciar el proyecto.....
 
- Que es Scromm gestión de proyectos investigar
+ Que es Scrum gestión de proyectos investigar
 
 
 ****## Fase 1**: Modelado Conceptual**: Entender el dominio del problema al cual deseo dar solución.
@@ -46,7 +46,7 @@ Una historia de usuario es una forma simple de recolectar requerimientos.
            2.Que es lo que quiere y para que lo quiere
            3.Crear prototipos, que es una versión básica de una solución de lo que deseo construir
 
-Fase 3: Diseño: Es el paso final del OOD. Con la información recolectada se puede comenzar a crear el Diagrama de Clases
+## Fase 3: Diseño: Es el paso final del OOD. Con la información recolectada se puede comenzar a crear el Diagrama de Clases
 
 
 Paso 1: Identificar las clases. Poner atención en las historias de usuario y los sustantivos, no estrés  si no están todas las clases la solución final probablemente se va a ver muy diferente a su diseño
@@ -64,7 +64,7 @@ Ya existen cosas creadas que se pueden reutilizar y aunque todos los problemas s
 
 Un patrón de diseño es una solución general re utilizable a un problema común con un concepto de diseño de software un patrón contiene una descripción que comunica objetos y clases para poder dar solución al problema al que me enfrento en un contexto particular.
 
-Un patron ya fue probada por expertos en desarrollo de software por lo cual ya son revisadas.
+Un patrón ya fue probada por expertos en desarrollo de software por lo cual ya son revisadas.
 El primer catalogo de diseño se creo en 1994
 
 Erick Gamma
@@ -81,11 +81,11 @@ Propósito: Refleja que es lo que hace el patrón
 Alcance: Especifica la aplicación para clases y objetos   ***buscar tabla de la categoría
 
 
-El creacional es el que concierne la creación de objetos
+# El creacional:| es el que concierne la creación de objetos
 
-El estructural::realizar composición entre clases y objetos
+# El estructural:realizar composición entre clases y objetos
 
-El Comportamiento: definir la forma en la que la clases y los objetos  se pueden distribuir responsabilidades entre clases y objetos
+# El Comportamiento: definir la forma en la que la clases y los objetos  se pueden distribuir responsabilidades entre clases y objetos
 
 
 Pueden ser orientados a clases u objetos.
