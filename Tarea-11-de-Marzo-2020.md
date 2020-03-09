@@ -21,3 +21,5 @@ Contiene reglas de gestión de eventos o acciones
 Recibir datos del modelo y los muestra al usuario.
 Tienen un registro de su controlador asociado.
 Puede dar servicios administrados por el controlador
+
+![](https://si.ua.es/es/documentacion/asp-net-mvc-3/imagenes/introduccion/flujo-mvc.png)
