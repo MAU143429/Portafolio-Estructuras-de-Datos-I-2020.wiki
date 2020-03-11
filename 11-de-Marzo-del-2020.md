@@ -33,3 +33,6 @@ En esta capa es donde actúa el usuario, también por esta capa me comunico con 
 
 
 Fin de Diagrama de Clase y Patrón de Diseño.
+
+
+==========================================================================================================================
