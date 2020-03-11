@@ -12,7 +12,7 @@ imagen diagrama de arquitectura
 
 MVC(Model View Controller):
 
-![](https://en.wikipedia.org/wiki/File:MVC-Process.svg)
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/MVC-Process.svg/1200px-MVC-Process.svg.png)
 
 Se divide en 3 Modelo, Vista y Controlador
 Controller: Envía comandos al modelo para actualizar el estado del modelo, también puede enviar comandos a la vista para actualizar la representación del modelo 
