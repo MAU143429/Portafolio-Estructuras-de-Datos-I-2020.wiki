@@ -36,3 +36,49 @@ Fin de Diagrama de Clase y Patrón de Diseño.
 
 
 ==================================================================
+# Estructuras de Datos Lineales
+
+Que es un ADT(Abstract Data Type):
+
+Son conjuntos de objetos que tienen definidos operaciones.
+
+Adts son matematicos
+
+Que son tipos de datos??
+
+* Listas
+* Conjuntos
+* Colas 
+* Grafos
+
+Así como otros datos los ADT´s tienen operaciones asociadas como:
+* Agregar 
+* Remover
+* Contener
+
+Como implementar un ADT en Java?
+Las clases pueden implementar ADTS.
+En un concepto de POO el ADT puede verse como una interfaz o una clase con características.
+
+Que operaciones deben ir en un ADT??
+
+Esto es decision del programador 
+Pero cuando aplico ADT tengo que tener cuidado con la exposicion de detalles de implmentacion 
+
+
+Arrays(Arreglo):
+
+Los arreglos son objetos que tienen un tamaño ilimitado.
+No existe un keywords para declarar un array
+
+Forma:
+
+int[] a;
+int a[];
+
+int[] a = new int [10];
+int[] b = (5, 4, 2, 1);
+
+
+
+
