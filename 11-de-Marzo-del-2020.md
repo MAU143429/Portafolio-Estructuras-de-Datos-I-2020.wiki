@@ -66,7 +66,7 @@ Esto es decision del programador
 Pero cuando aplico ADT tengo que tener cuidado con la exposicion de detalles de implmentacion 
 
 
-Arrays(Arreglo):
+### Arrays(Arreglo):
 
 Los arreglos son objetos que tienen un tamaño ilimitado.
 No existe un keywords para declarar un array
