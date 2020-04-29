@@ -16,6 +16,29 @@ Imperativo
 
 
 
+Abstraccion: Es una representacion no exacta de la realidad 
+
+Encapsulacion: Empaqueta los atributos y el comportamiento de los mismos, nos permite ocultar detalles de la implementacion de un objeto
+
+Clases: Molde o plantillas que se utiliza poara instanciar objetos
+
+Atributos: Crarçcterista de elementos relacionadas a una clase, variable asociada a un objeto 
+
+Metodos:Operaciones que hacen cambios en los atributos de un objeto
+
+Instancias: La creacion de un objeto using una clase INSTANCIASCION 
+
+Herencia: Unac lase puede compartir attributos a metods atravez de la herencia, muy buena forma para reutilizar codigo
+
+Polimorfismo: Esta relacionado con herencia, permite tratar objetos diferentes de una misma manera.
+
+Sobreescritura : Modificar elementos herendasdos de una clase padre
+Sobrecarga: Dos o mas metodos llamdos igyual dentro de una misma clase
+
+Modularidad: 
+
+
+
 
 
 
