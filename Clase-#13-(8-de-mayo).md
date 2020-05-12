@@ -1,3 +1,5 @@
+La clase comenzó con un Kahoot
+
 ## Patrones de diseño
 
 Es una regularidad discernible en el mundo realizado por una persona
@@ -91,3 +93,13 @@ El observado no sabe a cuantos envía el cambio
 
 ## Patrones de Arquitectura: Los patrones de diseño aplican cuando uno desea diseñar un sistema, ahora de forma análoga a los patrones de diseño también existen los patrones de arquitectura. Antes de que inicie el proceso de diseño los arquitectos de software diseña los patrones es decir uno no comienza a implementar un sistema hasta no tener la estructura del mismo.
 El arquitecto define todos los componentes que va a incluir el sistema.
+
+Dentro de los patrones de arquitectura uno delos mas conocidos es el MVC o Model View Controller:
+
+Divide el sistema en tres partes por separado, ya que tenemos un model un view y un controller, entonces el usuario ve el view e interactúa con el, luego el controller detecta esa interacción y lo pasa al modelo que es donde se encuentran los datos.
+
+Controller: Envía datos y actualiza datos maneja la lógica
+Modelo: Se almacena la información, los datos
+View: Nos permite mostrar información o nos permite que el usuario realice la información que quiera realizar.
+
+Luego de esto se hizo una Actividad que consiste en realizar un UML que representara un sistema para un Super
