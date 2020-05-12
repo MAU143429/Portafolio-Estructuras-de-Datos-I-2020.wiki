@@ -1,3 +1,5 @@
+La clase comenzó con un Kahoot
+
 ## Diagrama de Clases
 
 Existen maneras formales o buenas practicas para realizar un buen trabajo como programador
