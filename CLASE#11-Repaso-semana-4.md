@@ -1,3 +1,5 @@
+La clase comenzó con un Kahoot
+
 ## **Programación Orientada a Objetos**
 
 **Que es un objeto??**
