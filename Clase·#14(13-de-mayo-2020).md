@@ -92,7 +92,9 @@ Un nodo contiene un campo para los datos y otro para la dirección de memoria
 el último nodo apunta a  null
 
 
-* **Explicación de las listas enlazadas** *
+* **Explicación de las listas enlazadas** 
+
+-Insertar elemento
 
 
 
