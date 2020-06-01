@@ -1,0 +1,1 @@
+El profesor no se pudo presentar pero envió algunos ejercicio de listas que debiamos hacer y entregar antes de la siguiente clase (29 de mayo).
