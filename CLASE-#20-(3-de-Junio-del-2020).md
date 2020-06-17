@@ -1,9 +1,9 @@
-Insertion Sort
+## Insertion Sort
 
 Toma una estructura de datos preeferiblemente que una parte de ella este ordenada y comienza en la parte desordenada haciendo swap hasta que logra acomodarlo en el lugar correcto
 
 
-Shell sort
+## Shell sort
 
 Lo descubrio Donald L.Shell en 1959
 
@@ -13,7 +13,7 @@ Divide la lista en sub listas que son ordenadas
 
 No existe una forma correcta de escoger el gap hay muchas formas de hacerlo 
 
-Merge Sort 
+## Merge Sort 
 
 Divide en partes iguales
 Merge a parte izquierda y derecha
