@@ -2,6 +2,8 @@
 
 Toma una estructura de datos preferiblemente que una parte de ella este ordenada y comienza en la parte desordenada haciendo swap hasta que logra acomodarlo en el lugar correcto se ejecuta así sucesivamente 
 
+![](http://prntscr.com/t85nxq)
+
 
 ## Shell sort
 
