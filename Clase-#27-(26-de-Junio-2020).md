@@ -7,6 +7,8 @@ Se realizo una mini investigación de los arboles N-arios y B en parejas
 
 En este arbol es difícil acceder al hijo de un nodo debido a que no se sabe cuántos hijos tiene, para esto se puede obtener la cantidad preguntando a un hijo por sus hermanos y asi recorrerlo como una lista y obtener la cantidad de hijos por nodo.
 
+![](https://i.ytimg.com/vi/HgP-NCU-EQw/hqdefault.jpg)
+
 ## Árboles B
 
 Todos sus nodos hojas están el mismo nivel, es decir totalmente balanceado
