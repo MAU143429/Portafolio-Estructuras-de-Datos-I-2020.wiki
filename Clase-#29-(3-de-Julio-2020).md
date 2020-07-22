@@ -16,5 +16,5 @@ Hay tres formas de recorrer un arbol
 2. Prefijo
 3. Postfijo
 
-![](https://users.dcc.uchile.cl/~bebustos/apuntes/cc30a/Estructuras/arbolExpresiones.gif)
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/9/98/Exp-tree-ex-11.svg/250px-Exp-tree-ex-11.svg.png)
 
