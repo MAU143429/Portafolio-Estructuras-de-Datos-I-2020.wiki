@@ -13,11 +13,9 @@ Un grafo es denotado como G = {V,A}
 
 Un grafo puede estar no dirigido o dirigido.(flechas para identificar)en el caso de los grafos no dirigidos la línea sin dirección viaja hacia ambos lados
 
-![(https://www.researchgate.net/profile/Santiago_Bianco/publication/309278789/figure/fig7/AS:750920426078218@1556044789424/Ejemplos-de-un-grafo-dirigido-y-un-grafo-no-dirigido.ppm)
+![](https://luisguzman22.files.wordpress.com/2014/06/grafos-dirigido-y-no-dirigido.png)
 
-Una arista puede tener un peso asociado que se relaciona con el costo de trasladar datos, cuando se trabaja con un grafo en el cual las aristas tienen peso se le llama grafo pesado
-
-En los grafos no dirigidos se habla del peso de un nodo a la cantidad de aristas que  posee ese nodo 
+Una arista puede tener un peso asociado que se relaciona con el costo de trasladar datos, cuando se trabaja con un grafo en el cual las aristas tienen peso se le llama grafo pesado,en los grafos no dirigidos se habla del peso de un nodo a la cantidad de aristas que  posee ese nodo.ws
 
 Cuando tenemos un grafo dirigido vamos a tener un grado de input y un grado de output es decir cuantos salen de ese nodo y cuantos entran en ese nodo
 
@@ -26,7 +24,7 @@ Una ruta P es un conjunto de nodos que forman la ruta para ir de un nodo a otro,
 
 Un ciclo es una ruta simple que inicia y termina en el mismo lugar teniendo vértices diferentes en toda la ruta, no importa si v0 es igual a vn pero dentro de la ruta no se puede repetir, esto para considerarla simple.
 
-Cuando tenemos un DAG se le llama un grafo acíclico debido a que no existen ciclos
+Cuando tenemos un **DAG** se le llama un grafo acíclico debido a que no existen ciclos
 
 Un grafo es conectado si existe una ruta hacia cualquier nodo, no tiene que ser directo, mientras se pueda llegar de uno a todo vale.
 
@@ -39,14 +37,14 @@ Existen dos formas de representar listas
 
 Si el grafo es denso es mejor utilizar matriz pero si no lo es, es mejor utilizar la lista.
 
-## MATRIZ DE ADYACENCIA
+### Matriz de Adyacencia
 
 0 si no existe conexión
-1 si existe conexión directa del ese nodo a otro
+1 si existe conexión directa de ese nodo a otro
 
 Si existe algun otro numero que no sea 0 y 1 indica el peso
 
-## lista de adyacencia
+### Lista de Adyacencia
 
 Todos los nodos son un nodo de la lista y ese nodo tiene asociada otra lista con nodos con los cuales se puede comunicar
 
@@ -54,14 +52,14 @@ Recorrer un grafo es visitar el nodo
 
 Método para recorrer grafos
 
-Breadth-Firts
+### Breadth-Firts
 
 Utiliza una cola yFIFO el primero que entró es el primero que visito.
 
 
-Depth Firts
+### Depth Firts
 
-Lifo y trabaja con pila, ultimo que entro primero en salir 
+Lifo y trabaja con pila, ultimo que entro primero en salir.
 
 
 
