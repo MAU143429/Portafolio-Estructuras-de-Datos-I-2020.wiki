@@ -2,25 +2,18 @@
 
 Los grafos son estructuras de datos generales que tienen un rango grande de aplicaciones.
 
-
-
 Condiciones para que haya un arbol:
 
-Un nodo tiene solo un hijo.
+Un nodo tiene solo un hijo a diferencia de un grafo que si puede tener varios padres.Un grafo agrupa cantidades físicas y conceptuales, un grafo está compuesto de:
 
-Ha diferencia de un grafo que si puede tener varios padres
-
-
-Un grafo agrupa cantidades físicas y conceptuales, un grafo esta compuesto de:
-
-Vértices, nodos ,puntos
-
-aristas líneas que representan relaciones
+1. Vértices-Nodos-Puntos
+1. Aristas-Arcos-Líneas (representan relaciones)
 
 Un grafo es denotado como G = {V,A}
 
-Un grafo puede estar no dirigido o dirigido.(flechas para identificar)
-linea sin direccion viaja hacia ambos lados
+Un grafo puede estar no dirigido o dirigido.(flechas para identificar)en el caso de los grafos no dirigidos la línea sin dirección viaja hacia ambos lados
+
+![(https://www.researchgate.net/profile/Santiago_Bianco/publication/309278789/figure/fig7/AS:750920426078218@1556044789424/Ejemplos-de-un-grafo-dirigido-y-un-grafo-no-dirigido.ppm)
 
 Una arista puede tener un peso asociado que se relaciona con el costo de trasladar datos, cuando se trabaja con un grafo en el cual las aristas tienen peso se le llama grafo pesado
 
