@@ -1,1 +1,28 @@
-a
+Arbol de Expansion Minima
+
+Es un subconjunto del grafo que al tomar sus aristas y se suman nos de el peso minimo
+
+Debe de ser conectados y no debe de haber ciclos 
+
+Si el arbol tiene n vértices tendremos n-1 aristas
+
+Única ruta entre cada vértice del arbol
+
+Si añadimos un vértice se puedo formar un ciclo, cosa que no queremos que ocurra
+
+
+Cómo obtenerlo 
+
+Algoritmo de Prim
+
+Ese arbol se va formando conforme avanzamos en las etapas
+El algoritmo va encontrando cada vez un vértice para agregar siempre escogiendo primero al mínimo.
+
+
+
+Algoritmo  Kruskal
+
+Escoge siempre los menores y los ordena de los menores a mayores
+
+y escoge aristas que no formen ciclos
+
