@@ -1,0 +1,1 @@
+Se realizo la ultima clase y con ella el último quiz de curso.
