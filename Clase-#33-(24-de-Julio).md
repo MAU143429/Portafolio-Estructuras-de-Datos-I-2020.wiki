@@ -15,4 +15,6 @@ Versión 2, 3 ,4 etc de la matriz
 
 Se realiza de una manera parecida para el resto de versiones de la matriz
 
+![](https://inteligencia2010.files.wordpress.com/2010/08/grafo22.png?w=584)
+
 Se realizó la actividad #4
