@@ -11,9 +11,8 @@ Versión 1 de la matriz
 1 si hay un artco 
 0 si no lo hay
 
-Versión 2 de la matriz
-Versión 3 de la matriz
-Versión 4 de la matriz
+Versión 2, 3 ,4 etc de la matriz
 
+Se realiza de una manera parecida para el resto de versiones de la matriz
 
 Se realizó la actividad #4
