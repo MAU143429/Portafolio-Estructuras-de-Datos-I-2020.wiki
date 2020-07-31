@@ -10,7 +10,7 @@ Debe de ser conectados y no debe de haber ciclos
 
 * Si añadimos un vértice se puedo formar un ciclo, cosa que no queremos que ocurra
 
-![](https://www.ingenieriaindustrialonline.com/wp-content/uploads/2019/06/Sin-t%C3%ADtulo-317.png)
+![](https://sites.google.com/site/optimizaciontarea2/_/rsrc/1444521573349/arbol-de-peso-minimo/grafo%202.png)
 
 Cómo obtenerlo 
 
