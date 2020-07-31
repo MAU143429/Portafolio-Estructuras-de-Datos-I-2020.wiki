@@ -1,28 +1,29 @@
-Arbol de Expansion Minima
+## Arbol de Expansion Minima
 
-Es un subconjunto del grafo que al tomar sus aristas y se suman nos de el peso minimo
+Es un subconjunto del grafo que al tomar sus aristas y se suman nos de el peso mínimo.
 
 Debe de ser conectados y no debe de haber ciclos 
 
-Si el arbol tiene n vértices tendremos n-1 aristas
+* Si el arbol tiene n vértices tendremos n-1 aristas
 
-Única ruta entre cada vértice del arbol
+* Única ruta entre cada vértice del arbol
 
-Si añadimos un vértice se puedo formar un ciclo, cosa que no queremos que ocurra
+* Si añadimos un vértice se puedo formar un ciclo, cosa que no queremos que ocurra
 
 
 Cómo obtenerlo 
 
-Algoritmo de Prim
+## Algoritmo de Prim
 
-Ese arbol se va formando conforme avanzamos en las etapas
-El algoritmo va encontrando cada vez un vértice para agregar siempre escogiendo primero al mínimo.
+Ese arbol se va formando conforme avanzamos en las etapas. El algoritmo va encontrando cada vez un vértice para agregar siempre escogiendo primero al mínimo.
+
+![](https://cmop17.wordpress.com/files/2009/08/prim.png?w=300)
 
 
 
-Algoritmo  Kruskal
+## Algoritmo  Kruskal
 
-Escoge siempre los menores y los ordena de los menores a mayores
+Escoge siempre los menores y los ordena de los menores a mayores y escoge aristas que no formen ciclos.
 
-y escoge aristas que no formen ciclos
+![](https://jariasf.files.wordpress.com/2012/04/kruskals-algorithm.gif)
 
