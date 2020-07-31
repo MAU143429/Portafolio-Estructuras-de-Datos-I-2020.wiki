@@ -1,23 +1,19 @@
-Algorimo de Warshall
+## Algoritmo de Warshall
 
-Calcula una matriz de ruta P 
+Calcula una matriz de ruta P, busca que un nodo se comunique con otro sin necesidad de ser directo ya que este permite que otro nodo intervenga 
 
-Es muy siumilar al algoritmo de Floyd
+Es muy similar al algoritmo de Floyd
 
 En la diagonal siempre van a ver 1
 
-Version 1 de la matriz
+Versión 1 de la matriz
 
 1 si hay un artco 
 0 si no lo hay
 
-Version 2 de la matriz
-
-1
-
-Version 3 de la matriz
+Versión 2 de la matriz
+Versión 3 de la matriz
+Versión 4 de la matriz
 
 
-Version 4 de la matriz
-
- Se realizó la actividad #4
+Se realizó la actividad #4
